@@ -1,1 +1,1 @@
-# fpga-space-invaders
+# fpga-invaders
